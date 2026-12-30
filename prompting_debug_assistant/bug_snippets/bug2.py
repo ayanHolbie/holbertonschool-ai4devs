@@ -1,6 +1,24 @@
 def calculate_average(numbers):
-    total = sum(numbers)
+    if len(numbers) == 0:
+        return 0
+
+    total = 0
+
+    for number in numbers:
+        total += number
+
     average = total / 2
     return average
 
-print(calculate_average([10, 20, 30]))
+
+def main():
+    scores = [70, 80, 90, 100]
+    result = calculate_average(scores)
+
+    print("Scores:", scores)
+    print("Average:", result)
+
+
+if __name__ == "__main__":
+    main()
+    
